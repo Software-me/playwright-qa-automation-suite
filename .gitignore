@@ -1,0 +1,13 @@
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+.env
+*.log
+
+# Optional local captures (keep folder via .gitkeep)
+/screenshots/*
+!/screenshots/.gitkeep
+/videos/*
+!/videos/.gitkeep

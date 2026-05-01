@@ -1,0 +1,11 @@
+{
+  "validShipping": {
+    "firstName": "Ada",
+    "lastName": "Lovelace",
+    "postalCode": "78701"
+  },
+  "products": {
+    "backpack": "add-to-cart-sauce-labs-backpack",
+    "bikeLight": "add-to-cart-sauce-labs-bike-light"
+  }
+}
